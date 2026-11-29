@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>متون التوحيد - إذاعة البيان</title>
+    <description>سلسلة متون التوحيد (الأصول الثلاثة، القواعد الأربع، كتاب التوحيد) - إذاعة البيان. 8 حلقات كاملة.</description>
+    <link>https://github.com/bbenayed480-star/iktiyar-assadeed-fi-mutun-attauheed</link>
+    <language>ar</language>
+    <managingEditor>bbenayed480@gmail.com (إذاعة البيان)</managingEditor>
+    <itunes:owner>
+      <itunes:name>إذاعة البيان</itunes:name>
+      <itunes:email>bbenayed480@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:author>إذاعة البيان</itunes:author>
+    <itunes:summary>سلسلة متون التوحيد (الأصول الثلاثة، القواعد الأربع، كتاب التوحيد) - إذاعة البيان. 8 حلقات كاملة.</itunes:summary>
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <image>
+      <url>https://raw.githubusercontent.com/bbenayed480-star/iktiyar-assadeed-fi-mutun-attauheed/main/Mutun_Tauhid.jpg</url>
+      <title>متون التوحيد - إذاعة البيان</title>
+      <link>https://github.com/bbenayed480-star/iktiyar-assadeed-fi-mutun-attauheed</link>
+    </image>
+    <itunes:image href="https://raw.githubusercontent.com/bbenayed480-star/iktiyar-assadeed-fi-mutun-attauheed/main/Mutun_Tauhid.jpg"/>
+
+    <item>
+      <title>الأصول الثلاثة - كاملة</title>
+      <description>متن الأصول الثلاثة وأدلتها - إذاعة البيان (الحلقة 1 من السلسلة)</description>
+      <enclosure url="https://raw.githubusercontent.com/bbenayed480-star/iktiyar-assadeed-fi-mutun-attauheed/main/usul_komplett.mp3" length="3500000" type="audio/mpeg"/>
+      <guid isPermaLink="false">mutun-attauheed-ep01</guid>
+      <pubDate>Tue, 10 Oct 2017 12:00:00 +0000</pubDate>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>القواعد الأربع - كاملة</title>
+      <description>متن القواعد الأربع - إذاعة البيان (الحلقة 2 من السلسلة)</description>
+      <enclosure url="https://raw.githubusercontent.com/bbenayed480-star/iktiyar-assadeed-fi-mutun-attauheed/main/geschnitten_10%20%D9%85%D8%AA%D9%88%D9%86%20%D8%A7%D9%84%D8%AA%D9%88%D8%AD%D9%8A%D8%AF%20-%20%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%B9%D8%AF%20%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9.mp3" length="3500000" type="audio/mpeg"/>
+      <guid isPermaLink="false">mutun-attauheed-ep02</guid>
+      <pubDate>Wed, 11 Oct 2017 12:00:00 +0000</pubDate>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>كتاب التوحيد - الحلقة 1</title>
+      <description>الحلقة 1 من كتاب التوحيد - إذاعة البيان (الحلقة 3 من السلسلة)</description>
+      <enclosure url="https://raw.githubusercontent.com/bbenayed480-star/iktiyar-assadeed-fi-mutun-attauheed/main/Kitab_At_Tauhid_teil_01.mp3" length="3500000" type="audio/mpeg"/>
+      <guid isPermaLink="false">mutun-attauheed-ep03</guid>
+      <pubDate>Thu, 12 Oct 2017 12:00:00 +0000</pubDate>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>كتاب التوحيد - الحلقة 2</title>
+      <description>الحلقة 2 من كتاب التوحيد - إذاعة البيان (الحلقة 4 من السلسلة)</description>
+      <enclosure url="https://raw.githubusercontent.com/bbenayed480-star/iktiyar-assadeed-fi-mutun-attauheed/main/Kitab_At_Tauhid_teil_02.mp3" length="3500000" type="audio/mpeg"/>
+      <guid isPermaLink="false">mutun-attauheed-ep04</guid>
+      <pubDate>Fri, 13 Oct 2017 12:00:00 +0000</pubDate>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>كتاب التوحيد - الحلقة 3</title>
+      <description>الحلقة 3 من كتاب التوحيد - إذاعة البيان (الحلقة 5 من السلسلة)</description>
+      <enclosure url="https://raw.githubusercontent.com/bbenayed480-star/iktiyar-assadeed-fi-mutun-attauheed/main/Kitab_At_Tauhid_teil_03.mp3" length="3500000" type="audio/mpeg"/>
+      <guid isPermaLink="false">mutun-attauheed-ep05</guid>
+      <pubDate>Sat, 14 Oct 2017 12:00:00 +0000</pubDate>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>كتاب التوحيد - الحلقة 4</title>
+      <description>الحلقة 4 من كتاب التوحيد - إذاعة البيان (الحلقة 6 من السلسلة)</description>
+      <enclosure url="https://raw.githubusercontent.com/bbenayed480-star/iktiyar-assadeed-fi-mutun-attauheed/main/Kitab_At_Tauhid_teil_04.mp3" length="3500000" type="audio/mpeg"/>
+      <guid isPermaLink="false">mutun-attauheed-ep06</guid>
+      <pubDate>Sun, 15 Oct 2017 12:00:00 +0000</pubDate>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>كتاب التوحيد - الحلقة 5</title>
+      <description>الحلقة 5 من كتاب التوحيد - إذاعة البيان (الحلقة 7 من السلسلة)</description>
+      <enclosure url="https://raw.githubusercontent.com/bbenayed480-star/iktiyar-assadeed-fi-mutun-attauheed/main/Kitab_At_Tauhid_teil_05.mp3" length="3500000" type="audio/mpeg"/>
+      <guid isPermaLink="false">mutun-attauheed-ep07</guid>
+      <pubDate>Mon, 16 Oct 2017 12:00:00 +0000</pubDate>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>كتاب التوحيد - الحلقة 6</title>
+      <description>الحلقة 6 من كتاب التوحيد - إذاعة البيان (الحلقة 8 من السلسلة)</description>
+      <enclosure url="https://raw.githubusercontent.com/bbenayed480-star/iktiyar-assadeed-fi-mutun-attauheed/main/Kitab_At_Tauhid_teil_06.mp3" length="3500000" type="audio/mpeg"/>
+      <guid isPermaLink="false">mutun-attauheed-ep08</guid>
+      <pubDate>Tue, 17 Oct 2017 12:00:00 +0000</pubDate>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
